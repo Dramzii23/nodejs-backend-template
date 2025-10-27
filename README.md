@@ -1,9 +1,9 @@
 # 🚀 Node.js Backend Template
 
-[![CI/CD Pipeline](https://github.com/your-username/nodejs-backend-template/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/nodejs-backend-template/actions/workflows/ci.yml)
+[![CI/CD Pipeline](https://github.com/Dramzii23/nodejs-backend-template/actions/workflows/ci.yml/badge.svg)](https://github.com/Dramzii23/nodejs-backend-template/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D16.0.0-brightgreen.svg)](https://nodejs.org/)
-[![Test Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen.svg)](https://github.com/your-username/nodejs-backend-template)
+[![Test Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen.svg)](https://github.com/Dramzii23/nodejs-backend-template)
 
 A production-ready Node.js backend template with JWT authentication, user management, and comprehensive testing.
 
@@ -26,7 +26,7 @@ A production-ready Node.js backend template with JWT authentication, user manage
 # Click "Use this template" on GitHub
 
 # Option B: Clone manually
-git clone https://github.com/your-username/nodejs-backend-template.git my-project
+git clone https://github.com/Dramzii23/nodejs-backend-template.git my-project
 cd my-project
 ```
 
